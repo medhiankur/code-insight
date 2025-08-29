@@ -1,0 +1,15 @@
+# requirements.txt
+streamlit
+fastapi
+uvicorn
+aiohttp
+aiofiles
+openai
+python-dotenv
+networkx
+graphviz
+pyvis
+tree-sitter
+requests
+sqlalchemy
+nest-asyncio
